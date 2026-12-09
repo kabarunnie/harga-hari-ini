@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:21:20+07:00",
+  "updatedAt": "2026-12-09T08:45:53+07:00",
   "timezone": "Asia/Jakarta",
   "status": "ok",
   "notes": [
@@ -10,16 +10,11 @@
   "jisdorUsd": {
     "code": "USD",
     "unit": 1.0,
-    "value": 18404.0,
-    "date": "2026-12-07T00:00:00+07:00",
+    "value": 18380.0,
+    "date": "2026-12-08T00:00:00+07:00",
     "source": "Bank Indonesia — JISDOR (Jakarta Interbank Spot Dollar Rate)",
     "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/Default.aspx",
     "history": [
-      {
-        "date": "2026-11-27T00:00:00+07:00",
-        "unit": 1.0,
-        "value": 18375.0
-      },
       {
         "date": "2026-11-30T00:00:00+07:00",
         "unit": 1.0,
@@ -49,6 +44,11 @@
         "date": "2026-12-07T00:00:00+07:00",
         "unit": 1.0,
         "value": 18404.0
+      },
+      {
+        "date": "2026-12-08T00:00:00+07:00",
+        "unit": 1.0,
+        "value": 18380.0
       }
     ]
   },
@@ -56,225 +56,225 @@
     {
       "code": "AED",
       "unit": 1.0,
-      "beli": 4985.43,
-      "jual": 5035.67,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 4979.2,
+      "jual": 5029.38,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "AUD",
       "unit": 1.0,
-      "beli": 12065.76,
-      "jual": 12190.73,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 12033.57,
+      "jual": 12158.2,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "BND",
       "unit": 1.0,
-      "beli": 14143.8,
-      "jual": 14287.05,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 14143.93,
+      "jual": 14287.18,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "CAD",
       "unit": 1.0,
-      "beli": 12870.38,
-      "jual": 13004.3,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 12833.75,
+      "jual": 12964.56,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "CHF",
       "unit": 1.0,
-      "beli": 21457.68,
-      "jual": 21683.49,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 21407.12,
+      "jual": 21629.86,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "CNH",
       "unit": 1.0,
-      "beli": 2746.58,
-      "jual": 2774.35,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 2740.16,
+      "jual": 2767.78,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "CNY",
       "unit": 1.0,
-      "beli": 2746.62,
-      "jual": 2774.51,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 2740.45,
+      "jual": 2768.32,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "DKK",
       "unit": 1.0,
-      "beli": 2652.99,
-      "jual": 2680.04,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 2658.0,
+      "jual": 2684.91,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "EUR",
       "unit": 1.0,
-      "beli": 19828.21,
-      "jual": 20029.34,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 19864.53,
+      "jual": 20066.02,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "GBP",
       "unit": 1.0,
-      "beli": 23792.76,
-      "jual": 24037.43,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 23763.56,
+      "jual": 24009.78,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "HKD",
       "unit": 1.0,
-      "beli": 2337.02,
-      "jual": 2360.66,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 2334.96,
+      "jual": 2358.46,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "JPY",
       "unit": 100.0,
-      "beli": 11396.55,
-      "jual": 11513.96,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 11390.91,
+      "jual": 11506.82,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "KRW",
       "unit": 1.0,
-      "beli": 13.95,
-      "jual": 14.1,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 13.84,
+      "jual": 13.98,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "KWD",
       "unit": 1.0,
-      "beli": 59156.78,
-      "jual": 59770.63,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 59098.72,
+      "jual": 59711.98,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "LAK",
       "unit": 1.0,
-      "beli": 0.81,
+      "beli": 0.8,
       "jual": 0.82,
-      "date": "2026-12-08T00:00:00+07:00",
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "MYR",
       "unit": 1.0,
-      "beli": 4390.31,
-      "jual": 4439.76,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 4416.35,
+      "jual": 4465.05,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "NOK",
       "unit": 1.0,
-      "beli": 1846.9,
-      "jual": 1868.17,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 1850.59,
+      "jual": 1871.46,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "NZD",
       "unit": 1.0,
-      "beli": 9862.83,
-      "jual": 9971.2,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 9882.89,
+      "jual": 9985.91,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "PGK",
       "unit": 1.0,
-      "beli": 3909.61,
-      "jual": 4263.33,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 3900.85,
+      "jual": 4254.08,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "PHP",
       "unit": 1.0,
-      "beli": 285.16,
-      "jual": 288.19,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 285.0,
+      "jual": 288.34,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "SAR",
       "unit": 1.0,
-      "beli": 4877.99,
-      "jual": 4927.54,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 4870.85,
+      "jual": 4920.33,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "SEK",
       "unit": 1.0,
-      "beli": 1766.34,
-      "jual": 1784.95,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 1770.1,
+      "jual": 1788.75,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "SGD",
       "unit": 1.0,
-      "beli": 14143.8,
-      "jual": 14287.05,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 14142.84,
+      "jual": 14286.08,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "THB",
       "unit": 1.0,
-      "beli": 541.13,
-      "jual": 546.9,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 538.68,
+      "jual": 544.57,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
     {
       "code": "USD",
       "unit": 1.0,
-      "beli": 18311.98,
-      "jual": 18496.02,
-      "date": "2026-12-08T00:00:00+07:00",
+      "beli": 18288.1,
+      "jual": 18471.9,
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     },
@@ -283,7 +283,7 @@
       "unit": 1.0,
       "beli": 0.7,
       "jual": 0.71,
-      "date": "2026-12-08T00:00:00+07:00",
+      "date": "2026-12-09T00:00:00+07:00",
       "source": "Bank Indonesia — Kurs Transaksi",
       "sourceUrl": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx"
     }
