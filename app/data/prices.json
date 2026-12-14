@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T09:11:37+07:00",
+  "updatedAt": "2026-12-14T14:22:32+07:00",
   "timezone": "Asia/Jakarta",
-  "status": "ok",
+  "status": "partial",
   "notes": [
     "Kurs USD JISDOR dan Kurs Transaksi diambil dari web service resmi Bank Indonesia.",
     "Nilai tidak diubah. Jika pengambilan gagal, nilai terakhir yang berhasil diambil tetap ditampilkan beserta tanggalnya.",
@@ -295,5 +295,7 @@
     "items": [],
     "lastVerified": null
   },
-  "fetchErrors": []
+  "fetchErrors": [
+    "JISDOR: URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+  ]
 }
